@@ -1,0 +1,22 @@
+services:
+  web:
+    image: php:5.6-apache
+    ports:
+      - "8081:80"
+    volumes:
+      - ./src:/var/www/html
+    depends_on:
+      - db
+
+  db:
+    image: mysql:5.7
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: appdb
+    ports:
+      - "3307:3306"
+    volumes:
+      - p1_mysql_data:/var/lib/mysql
+
+volumes:
+  p1_mysql_data:
