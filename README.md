@@ -1,2 +1,2 @@
-# lab-git-docker - local conflict
+# lab-git-docker - resolved
 Ready for exam
